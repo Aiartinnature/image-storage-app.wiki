@@ -1,5 +1,3 @@
-# Configuration Guide
-
 This guide explains how to configure and customize the Image Storage Application to meet your specific needs.
 
 ## Configuration Files
